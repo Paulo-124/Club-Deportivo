@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        app:title="@string/equipo_titulo_nuevo" app:navigationIcon="@drawable/ic_back" app:navigationContentDescription="@string/cd_volver"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                <com.google.android.material.imageview.ShapeableImageView android:id="@+id/ivLogo"
+                    android:layout_width="72dp" android:layout_height="72dp" android:scaleType="centerCrop" android:padding="14dp"
+                    app:shapeAppearanceOverlay="@style/Club.Avatar" android:src="@drawable/ic_group"
+                    android:background="?attr/colorSurfaceVariant" android:contentDescription="@string/cd_logotipo"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnLogo" style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="16dp" android:text="@string/btn_elegir_logo"/>
+            </LinearLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilNombre" style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:hint="@string/hint_nombre_equipo">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etNombre" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapWords"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.materialswitch.MaterialSwitch android:id="@+id/swActivo" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:checked="true" android:text="@string/sw_activo"/>
+
+            <TextView android:id="@+id/tvSecDelegado" style="@style/Club.Seccion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sec_delegado_equipo"/>
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvDelegados" android:layout_width="match_parent" android:layout_height="wrap_content"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" android:nestedScrollingEnabled="false"/>
+            <TextView android:id="@+id/tvErrorDelegado" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="?attr/colorError" android:visibility="gone"/>
+        </LinearLayout>
+    </ScrollView>
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnGuardar" android:layout_width="match_parent" android:layout_height="56dp" android:layout_margin="16dp" android:text="@string/btn_guardar"/>
+</LinearLayout>

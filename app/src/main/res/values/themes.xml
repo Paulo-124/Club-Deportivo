@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Club" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/club_primary</item>
+        <item name="colorOnPrimary">@color/club_on_primary</item>
+        <item name="colorSecondary">@color/club_secondary</item>
+        <item name="colorOnSecondary">@color/club_on_secondary</item>
+        <item name="colorSurface">@color/club_surface</item>
+        <item name="colorOnSurface">@color/club_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/club_on_surface_variant</item>
+        <item name="colorOutline">@color/club_outline</item>
+        <item name="colorError">@color/club_error</item>
+        <item name="android:colorBackground">@color/club_background</item>
+        <item name="android:statusBarColor">@color/club_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Club.Seccion" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:layout_marginBottom">8dp</item>
+    </style>
+    <style name="Club.Dato.Label" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">?attr/colorOnSurfaceVariant</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+    </style>
+    <style name="Club.Dato.Valor" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">end</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Club.Card" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">?attr/colorSurface</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+    <style name="Club.Avatar" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

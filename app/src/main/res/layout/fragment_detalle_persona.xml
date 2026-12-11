@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize" app:title="@string/detalle_titulo" app:navigationIcon="@drawable/ic_back" app:navigationContentDescription="@string/cd_volver" app:menu="@menu/menu_detalle_persona"/>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                <com.google.android.material.imageview.ShapeableImageView android:id="@+id/ivFoto"
+                    android:layout_width="88dp" android:layout_height="88dp" android:scaleType="centerCrop"
+                    app:shapeAppearanceOverlay="@style/Club.Avatar" android:src="@drawable/ic_person"
+                    android:background="?attr/colorSurfaceVariant" android:contentDescription="@string/cd_foto"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:layout_marginStart="16dp" android:orientation="vertical">
+                    <TextView android:id="@+id/tvNombreCompleto" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceHeadlineSmall"
+                        tools:text="Nombre Apellidos"/>
+                    <com.google.android.material.chip.ChipGroup android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.google.android.material.chip.Chip android:id="@+id/chipJugador" style="@style/Widget.Material3.Chip.Assist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sec_jugador"/><com.google.android.material.chip.Chip android:id="@+id/chipDelegado" style="@style/Widget.Material3.Chip.Assist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sec_delegado"/><com.google.android.material.chip.Chip android:id="@+id/chipEstado" style="@style/Widget.Material3.Chip.Assist" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_estado"/>
+                    </com.google.android.material.chip.ChipGroup>
+                </LinearLayout>
+            </LinearLayout>
+
+        <TextView style="@style/Club.Seccion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sec_datos"/>
+            <com.google.android.material.card.MaterialCardView style="@style/Club.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:orientation="horizontal"><TextView style="@style/Club.Dato.Label" android:layout_height="wrap_content" android:text="@string/lbl_dni"/><TextView android:id="@+id/tvDni" style="@style/Club.Dato.Valor" android:layout_height="wrap_content"/></LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:orientation="horizontal"><TextView style="@style/Club.Dato.Label" android:layout_height="wrap_content" android:text="@string/lbl_nacimiento"/><TextView android:id="@+id/tvNacimiento" style="@style/Club.Dato.Valor" android:layout_height="wrap_content"/></LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:orientation="horizontal"><TextView style="@style/Club.Dato.Label" android:layout_height="wrap_content" android:text="@string/lbl_edad"/><TextView android:id="@+id/tvEdad" style="@style/Club.Dato.Valor" android:layout_height="wrap_content"/></LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout android:id="@+id/groupJugador" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <TextView style="@style/Club.Seccion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sec_jugador"/>
+                <com.google.android.material.card.MaterialCardView style="@style/Club.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:orientation="horizontal"><TextView style="@style/Club.Dato.Label" android:layout_height="wrap_content" android:text="@string/lbl_posicion"/><TextView android:id="@+id/tvPosicion" style="@style/Club.Dato.Valor" android:layout_height="wrap_content"/></LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/groupDelegado" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <TextView style="@style/Club.Seccion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sec_delegado"/>
+                <com.google.android.material.card.MaterialCardView style="@style/Club.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:orientation="horizontal"><TextView style="@style/Club.Dato.Label" android:layout_height="wrap_content" android:text="@string/lbl_telefono"/><TextView android:id="@+id/tvTelefono" style="@style/Club.Dato.Valor" android:layout_height="wrap_content"/></LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:orientation="horizontal"><TextView style="@style/Club.Dato.Label" android:layout_height="wrap_content" android:text="@string/lbl_correo"/><TextView android:id="@+id/tvCorreo" style="@style/Club.Dato.Valor" android:layout_height="wrap_content"/></LinearLayout>
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="horizontal">
+                            <com.google.android.material.button.MaterialButton android:id="@+id/btnLlamar" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:insetLeft="0dp" android:insetRight="0dp" android:text="@string/btn_llamar"/>
+                            <com.google.android.material.button.MaterialButton android:id="@+id/btnWhatsapp" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginHorizontal="8dp" android:text="@string/btn_whatsapp"/>
+                            <com.google.android.material.button.MaterialButton android:id="@+id/btnCorreo" style="@style/Widget.Material3.Button.TonalButton" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="@string/btn_correo"/>
+                        </LinearLayout>
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+
+        <TextView style="@style/Club.Seccion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sec_acceso"/>
+            <com.google.android.material.card.MaterialCardView android:id="@+id/cardAcceso" style="@style/Club.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                    <LinearLayout android:id="@+id/groupConAcceso" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:orientation="horizontal"><TextView style="@style/Club.Dato.Label" android:layout_height="wrap_content" android:text="@string/lbl_email"/><TextView android:id="@+id/tvUsuarioEmail" style="@style/Club.Dato.Valor" android:layout_height="wrap_content"/></LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:orientation="horizontal"><TextView style="@style/Club.Dato.Label" android:layout_height="wrap_content" android:text="@string/lbl_rol"/><TextView android:id="@+id/tvUsuarioRol" style="@style/Club.Dato.Valor" android:layout_height="wrap_content"/></LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:orientation="horizontal"><TextView style="@style/Club.Dato.Label" android:layout_height="wrap_content" android:text="@string/lbl_estado"/><TextView android:id="@+id/tvUsuarioEstado" style="@style/Club.Dato.Valor" android:layout_height="wrap_content"/></LinearLayout>
+                    </LinearLayout>
+                    <LinearLayout android:id="@+id/groupSinAcceso" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/sin_acceso_aviso"/>
+                        <com.google.android.material.button.MaterialButton android:id="@+id/btnCrearAcceso"
+                            style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="@string/btn_crear_acceso"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

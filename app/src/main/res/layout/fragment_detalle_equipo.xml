@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        app:title="@string/equipo_detalle_titulo" app:navigationIcon="@drawable/ic_back" app:navigationContentDescription="@string/cd_volver" app:menu="@menu/menu_detalle_equipo"/>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+                <com.google.android.material.imageview.ShapeableImageView android:id="@+id/ivLogo"
+                    android:layout_width="88dp" android:layout_height="88dp" android:scaleType="centerCrop" android:padding="16dp"
+                    app:shapeAppearanceOverlay="@style/Club.Avatar" android:src="@drawable/ic_group"
+                    android:background="?attr/colorSurfaceVariant" android:contentDescription="@string/cd_logotipo"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="16dp" android:orientation="vertical">
+                    <TextView android:id="@+id/tvNombre" android:layout_width="match_parent" android:layout_height="wrap_content" android:textAppearance="?attr/textAppearanceHeadlineSmall"/>
+                    <com.google.android.material.chip.Chip android:id="@+id/chipEstado" style="@style/Widget.Material3.Chip.Assist" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView style="@style/Club.Seccion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sec_datos_equipo"/>
+            <com.google.android.material.card.MaterialCardView style="@style/Club.Card" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:orientation="horizontal"><TextView style="@style/Club.Dato.Label" android:layout_height="wrap_content" android:text="@string/lbl_delegado"/><TextView android:id="@+id/tvDelegado" style="@style/Club.Dato.Valor" android:layout_height="wrap_content"/></LinearLayout>
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:orientation="horizontal"><TextView style="@style/Club.Dato.Label" android:layout_height="wrap_content" android:text="@string/lbl_dni"/><TextView android:id="@+id/tvDniDelegado" style="@style/Club.Dato.Valor" android:layout_height="wrap_content"/></LinearLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView style="@style/Club.Seccion" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/lbl_inscripciones_titulo"/>
+            <TextView android:id="@+id/tvSinInscripciones" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sin_inscripciones" android:textColor="?attr/colorOnSurfaceVariant" android:visibility="gone"/>
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvInscripciones" android:layout_width="match_parent" android:layout_height="wrap_content"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" android:nestedScrollingEnabled="false"/>
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnInscribir" android:layout_width="match_parent" android:layout_height="56dp" android:layout_marginTop="16dp"
+                android:text="@string/btn_inscribir" android:visibility="gone"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

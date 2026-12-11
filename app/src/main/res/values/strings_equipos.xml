@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Módulo de inscripción de equipos -->
+<resources>
+    <string name="nav_equipos">Equipos</string>
+    <string name="inicio_campeonatos">Ver campeonatos</string>
+
+    <!-- Equipos -->
+    <string name="equipos_titulo">Equipos</string>
+    <string name="equipos_vacio">Aún no hay equipos registrados</string>
+    <string name="hint_buscar_equipo">Buscar equipo o delegado</string>
+    <string name="cd_nuevo_equipo">Nuevo equipo</string>
+    <string name="cd_logotipo">Logotipo del equipo</string>
+    <string name="sec_datos_equipo">Datos del equipo</string>
+    <string name="equipo_titulo_nuevo">Nuevo equipo</string>
+    <string name="equipo_titulo_editar">Editar equipo</string>
+    <string name="equipo_detalle_titulo">Equipo</string>
+    <string name="hint_nombre_equipo">Nombre del equipo</string>
+    <string name="btn_elegir_logo">Elegir logotipo</string>
+    <string name="sec_delegado_equipo">Delegado que representa al equipo</string>
+    <string name="lbl_delegado">Delegado</string>
+    <string name="lbl_inscripciones_titulo">Inscripciones</string>
+    <string name="sin_inscripciones">Aún no está inscrito en ningún campeonato</string>
+    <string name="btn_inscribir">Inscribir en un campeonato</string>
+    <string name="inscripcion_detalle">Inscrito el %1$s · por %2$s</string>
+    <string name="equipo_inscripciones">%1$d inscripciones</string>
+    <string name="equipo_guardado">Equipo guardado</string>
+    <string name="error_nombre_equipo">El nombre debe tener al menos 2 caracteres</string>
+    <string name="error_nombre_repetido">Ya existe un equipo con este nombre</string>
+    <string name="error_delegado_requerido">Elige al delegado del equipo</string>
+    <string name="error_delegado_duplicado">Ese delegado ya representa a otro equipo</string>
+    <string name="error_delegado_con_equipo">Esta persona representa a un equipo: no puede dejar de ser delegado</string>
+    <string name="equipo_inactivo_aviso">Equipo inactivo: no puede inscribirse en campeonatos</string>
+    <string name="confirmar_desactivar_equipo">¿Desactivar este equipo? Sus inscripciones se conservan, pero no podrá inscribirse en nuevos campeonatos.</string>
+    <string name="confirmar_activar_equipo">¿Activar este equipo?</string>
+    <string name="elegir_campeonato">Elegir campeonato</string>
+    <string name="sin_campeonatos_disponibles">No hay campeonatos programados disponibles para este equipo</string>
+    <string name="inscripcion_ok">Equipo inscrito</string>
+    <string name="inscripcion_equipo_inactivo">El equipo está inactivo</string>
+    <string name="inscripcion_cerrado">El campeonato ya no admite inscripciones</string>
+    <string name="inscripcion_repetida">El equipo ya está inscrito en ese campeonato</string>
+    <string name="confirmar_anular">¿Anular la inscripción en %1$s?</string>
+    <string name="inscripcion_anulada">Inscripción anulada</string>
+    <string name="inscripcion_no_anulable">Solo se puede anular mientras el campeonato esté programado</string>
+    <string name="btn_anular">Anular inscripción</string>
+
+    <!-- Campeonatos -->
+    <string name="campeonatos_titulo">Campeonatos</string>
+    <string name="campeonatos_vacio">Aún no hay campeonatos</string>
+    <string name="cd_nuevo_campeonato">Nuevo campeonato</string>
+    <string name="campeonato_titulo_nuevo">Nuevo campeonato</string>
+    <string name="campeonato_titulo_editar">Editar campeonato</string>
+    <string name="hint_denominacion">Denominación (ej. Copa Apertura)</string>
+    <string name="hint_temporada">Temporada (ej. 2026-I)</string>
+    <string name="hint_anio">Año</string>
+    <string name="hint_fecha_inicio">Fecha de inicio</string>
+    <string name="hint_fecha_fin">Fecha de fin</string>
+    <string name="hint_puntos_victoria">Puntos por victoria</string>
+    <string name="hint_puntos_empate">Puntos por empate</string>
+    <string name="lbl_estado_campeonato">Estado del campeonato</string>
+    <string name="camp_programado">Programado</string>
+    <string name="camp_en_curso">En curso</string>
+    <string name="camp_finalizado">Finalizado</string>
+    <string name="campeonato_fechas">%1$s al %2$s</string>
+    <string name="campeonato_puntos">Victoria %1$d · Empate %2$d</string>
+    <string name="campeonato_equipos">%1$d equipos</string>
+    <string name="campeonato_guardado">Campeonato guardado</string>
+    <string name="campeonato_eliminado">Campeonato eliminado</string>
+    <string name="btn_eliminar">Eliminar campeonato</string>
+    <string name="confirmar_eliminar_campeonato">¿Eliminar este campeonato? Se borrarán también sus inscripciones.</string>
+    <string name="error_anio">El año debe estar entre 2000 y 2100</string>
+    <string name="error_fechas">La fecha de fin no puede ser anterior a la de inicio</string>
+    <string name="error_puntos">Ingresa un número entero (0 o más)</string>
+    <string name="error_puntos_orden">La victoria no puede valer menos que el empate</string>
+    <string name="error_campeonato_repetido">Ya existe ese campeonato en esa temporada</string>
+    <string name="campeonato_sin_equipos">Sin equipos inscritos</string>
+    <string name="campeonato_equipos_inscritos">Equipos inscritos:</string>
+</resources>

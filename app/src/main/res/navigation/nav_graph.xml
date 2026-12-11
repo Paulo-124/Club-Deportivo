@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Los ids de la barra inferior (nav_inicio, nav_personas, nav_usuarios, nav_perfil) coinciden con los del menú. -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph" app:startDestination="@id/nav_inicio">
+
+    <fragment android:id="@+id/nav_inicio" android:name="com.club.deportivo.ui.inicio.InicioFragment"/>
+    <fragment android:id="@+id/nav_personas" android:name="com.club.deportivo.ui.personas.ListaPersonasFragment"/>
+    <fragment android:id="@+id/nav_equipos" android:name="com.club.deportivo.ui.equipos.ListaEquiposFragment"/>
+    <fragment android:id="@+id/nav_usuarios" android:name="com.club.deportivo.ui.usuarios.ListaUsuariosFragment"/>
+    <fragment android:id="@+id/nav_perfil" android:name="com.club.deportivo.ui.perfil.PerfilFragment"/>
+
+    <fragment android:id="@+id/detallePersonaFragment" android:name="com.club.deportivo.ui.personas.DetallePersonaFragment">
+        <argument android:name="personaId" app:argType="long" android:defaultValue="0L"/>
+    </fragment>
+    <fragment android:id="@+id/formularioPersonaFragment" android:name="com.club.deportivo.ui.personas.FormularioPersonaFragment">
+        <argument android:name="personaId" app:argType="long" android:defaultValue="0L"/>
+    </fragment>
+    <fragment android:id="@+id/formularioUsuarioFragment" android:name="com.club.deportivo.ui.usuarios.FormularioUsuarioFragment">
+        <argument android:name="usuarioId" app:argType="long" android:defaultValue="0L"/>
+        <argument android:name="personaId" app:argType="long" android:defaultValue="0L"/>
+    </fragment>
+
+    <!-- Módulo de inscripción de equipos -->
+    <fragment android:id="@+id/detalleEquipoFragment" android:name="com.club.deportivo.ui.equipos.DetalleEquipoFragment">
+        <argument android:name="equipoId" app:argType="long" android:defaultValue="0L"/>
+    </fragment>
+    <fragment android:id="@+id/formularioEquipoFragment" android:name="com.club.deportivo.ui.equipos.FormularioEquipoFragment">
+        <argument android:name="equipoId" app:argType="long" android:defaultValue="0L"/>
+    </fragment>
+    <fragment android:id="@+id/listaCampeonatosFragment" android:name="com.club.deportivo.ui.campeonatos.ListaCampeonatosFragment"/>
+    <fragment android:id="@+id/formularioCampeonatoFragment" android:name="com.club.deportivo.ui.campeonatos.FormularioCampeonatoFragment">
+        <argument android:name="campeonatoId" app:argType="long" android:defaultValue="0L"/>
+    </fragment>
+</navigation>
