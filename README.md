@@ -232,17 +232,6 @@ ClubDeportivo/
     │       └── perfil/         # perfil y cambio de foto
     └── res/                    # layouts, menús, navegación, strings, drawables
 ```
-
----
-
-## 🖼️ Capturas
-
-> Agrega aquí tus capturas (guárdalas en una carpeta `docs/` del repositorio):
->
-> | Login | Inicio (ADMIN) | Personas | Equipos |
-> |---|---|---|---|
-> | `docs/login.png` | `docs/inicio.png` | `docs/personas.png` | `docs/equipos.png` |
-
 ---
 
 ## 🧯 Solución de problemas
