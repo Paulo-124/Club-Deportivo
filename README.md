@@ -182,7 +182,7 @@ El proyecto es 100 % Java: no usa Kotlin.
 **Pasos**
 
 ```bash
-git clone https://github.com/<tu-usuario>/<tu-repositorio>.git
+git clone https://github.com/Paulo-124/Club-Deportivo.git
 ```
 
 1. En Android Studio: **File → Open** y elige la carpeta que contiene `settings.gradle.kts` (no la carpeta `app`).
@@ -255,5 +255,3 @@ ClubDeportivo/
 | "Ocurrió un error. Inténtelo de nuevo." | Abre **Logcat**, filtra por `AppExecutors` y lee la excepción |
 | La cámara no abre en el emulador | *Device Manager → editar emulador → Show Advanced Settings* y configura la cámara trasera como *Emulated* o *VirtualScene* |
 | El emulador va lento | Usa una imagen x86_64 y asigna 2 GB de RAM o más |
-
----
